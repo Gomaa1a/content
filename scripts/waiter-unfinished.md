@@ -1,26 +1,26 @@
-# The waiter (why you can't sleep), ~40 s. Film in 5 takes.
+# The waiter (why you can't sleep), ~35 s. 5 short takes. v2: prop opening, faster.
 
-**Take 1: hook + promise** (on-screen: الجرسون بيفتكر طلبك.. لحد ما تدفع)
-El garson befakar talabak kolo… le7ad ma tedfa3. awel ma tedfa3… beynsah.
-W dah nafs el sabab elly msh bey5alik tenam.
+**Take 1: hook (under 3 s)**
+[Hold a café receipt. Look at it, then at the camera.]
+El garson befakar talabak kolo… le7ad ma tedfa3.
+Awel ma tedfa3… beynsah.
+On-screen text: الجرسون بيفتكر طلبك.. لحد ما تدفع
 
-**Take 2: the study**
-Fe 3alema esmaha Zeigarnik la7zet dah f ahwa.
-W la2et en el 7aga elly ma 5elsetsh… dma8ak masek feha.
-W elly 5elset… beynsaha 3ala tool.
+**Take 2: the study (by second 5)**
+Dah esmo Zeigarnik effect.
+El 7aga elly ma 5elsetsh… dma8ak masek feha.
 
 **Take 3: you**
-W ana kol leila 3al sereer: el email elly ma ba3atosh… el sho8l elly fadel… el kalam elly ma 2oltohosh.
+3ashan keda kol leila 3al sereer: el email elly ma ba3atosh… el sho8l elly fadel…
 Kolo laf f dma8y.
 
-**Take 4: the fix**
-El 7al msh enak t5alas kol 7aga.
-El 7al enak tekteb: "bokra ha3ml kaza." bas.
-Fe dirasa tanya la2et en lama tekteb plan… dma8ak beyhda. 3ashan 3eref en fe 7ad mas2ool.
+**Take 4: the fix (the part people save)**
+El 7al? ektebha. "Bokra ha3ml kaza." bas.
+Dma8ak beyhda… 3ashan 3eref en fe plan.
 
 **Take 5: ending + loop**
 Fa 2abl ma tenam… ektebha.
-W seb dma8ak yeb2a zay el garson… (cut, loops to the hook)
+W seb dma8ak yeb2a zay…   (cut, loops to "El garson…")
 
 Caption: إيه الحاجة اللي مش بتسيبك تنام؟ 👇
 Sources: Zeigarnik (1927); Masicampo & Baumeister (2011), writing a plan for unfinished goals reduces intrusive thoughts.
